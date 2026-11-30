@@ -7306,7 +7306,206 @@
       ],
       "note": "Actual acquisition comparison; observedAt is not the date construction, operation, or application began.",
       "id": "facility-observation:262ab6e439c58f18a9f9e313"
+    },
+    {
+      "sourceGroup": "hyperscale",
+      "facilityId": "LLF-HS-microsoft-silver-springs",
+      "observedAt": "2026-11-30T09:50:11.018Z",
+      "kind": "lifecycle_changed",
+      "changedFields": [
+        "name",
+        "lifecycle"
+      ],
+      "previousLifecycle": "unknown",
+      "lifecycle": "construction",
+      "sourceAsOf": null,
+      "sourceIds": [
+        "llf-hs-src-ac37678eb7f6-2802bcc8c33f",
+        "llf-hs-src-40874be3d2cf-6ebb9dc97838",
+        "llf-hs-src-ac37678eb7f6-31a06f45b993",
+        "llf-hs-src-ac37678eb7f6-d94a030eec7a",
+        "llf-hs-src-40874be3d2cf-0cf22bdf22f9",
+        "llf-hs-src-ac37678eb7f6-e76a23c32a60",
+        "llf-hs-src-40874be3d2cf-93eddf515cfc",
+        "llf-hs-src-ac37678eb7f6-d5e1702cb872",
+        "llf-hs-src-40874be3d2cf-6057a731a837",
+        "llf-hs-src-ac37678eb7f6-4c4be1970cab",
+        "llf-hs-src-40874be3d2cf-c86bd7aa5b9c",
+        "llf-hs-src-ac37678eb7f6-b87a6bd7e7b5",
+        "llf-hs-src-40874be3d2cf-c17101de29a9",
+        "llf-hs-src-ac37678eb7f6-a6364ba1c542",
+        "llf-hs-src-40874be3d2cf-5f3b65e5004e",
+        "llf-hs-src-ac37678eb7f6-2e9a2a08d082",
+        "llf-hs-src-40874be3d2cf-27a51d3a1831",
+        "llf-hs-src-ac37678eb7f6-c158de09f05e",
+        "llf-hs-src-40874be3d2cf-be6f0acc94d1",
+        "llf-hs-src-ac37678eb7f6-5115a3dddc71",
+        "llf-hs-src-40874be3d2cf-4521ff689b9f",
+        "llf-hs-src-ac37678eb7f6-1e5612c207b3",
+        "llf-hs-src-40874be3d2cf-a20cdcc2bc76",
+        "llf-hs-src-ac37678eb7f6-45d4f37ed1eb",
+        "llf-hs-src-40874be3d2cf-0ec37d5d8b0d",
+        "llf-hs-src-ac37678eb7f6-47ff025d2223",
+        "llf-hs-src-40874be3d2cf-b8019c57fb67"
+      ],
+      "note": "Actual acquisition comparison; observedAt is not the date construction, operation, or application began.",
+      "id": "facility-observation:06b1afd1100014c8b3e11ff1"
+    },
+    {
+      "sourceGroup": "epoch",
+      "facilityId": "LLF-EPOCH-anthropic-abernathy",
+      "observedAt": "2026-11-30T09:50:16.904Z",
+      "kind": "facility_discovered",
+      "changedFields": [
+        "facility"
+      ],
+      "previousLifecycle": null,
+      "lifecycle": "construction",
+      "sourceAsOf": "2026-05-13",
+      "sourceIds": [
+        "epoch-source-d75d6aa84387404c-6c68433da9de4422",
+        "epoch-source-19998badc97b751e-1613f6b661c4db16",
+        "epoch-source-433839119817ce25-f013175edfea357f"
+      ],
+      "note": "Actual acquisition comparison; observedAt is not the date construction, operation, or application began.",
+      "id": "facility-observation:d8fb218665d9e1a247e5b1fa"
+    },
+    {
+      "sourceGroup": "epoch",
+      "facilityId": "LLF-EPOCH-anthropic-river-bend",
+      "observedAt": "2026-11-30T09:50:16.904Z",
+      "kind": "facility_discovered",
+      "changedFields": [
+        "facility"
+      ],
+      "previousLifecycle": null,
+      "lifecycle": "construction",
+      "sourceAsOf": "2026-10-09",
+      "sourceIds": [
+        "epoch-source-bd18b093a7d0b49e-6c68433da9de4422",
+        "epoch-source-43f24a3ce54118bd-1613f6b661c4db16",
+        "epoch-source-433839119817ce25-f013175edfea357f"
+      ],
+      "note": "Actual acquisition comparison; observedAt is not the date construction, operation, or application began.",
+      "id": "facility-observation:601cdbc7af493793bec8b20a"
+    },
+    {
+      "sourceGroup": "epoch",
+      "facilityId": "LLF-EPOCH-colossus-2",
+      "observedAt": "2026-11-30T09:50:16.904Z",
+      "kind": "facility_details_changed",
+      "changedFields": [
+        "asOf",
+        "capacityFacts",
+        "events"
+      ],
+      "previousLifecycle": "construction",
+      "lifecycle": "construction",
+      "sourceAsOf": "2026-10-28",
+      "sourceIds": [
+        "epoch-source-272ee8840c59b501-4a46b5c376ffc177",
+        "epoch-source-2be9079ea5d314e4-4a1b35b1b0179a3f",
+        "epoch-source-433839119817ce25-f013175edfea357f",
+        "epoch-source-5424316d9d06c215-4a880c04f151d9b1",
+        "epoch-source-5424316d9d06c215-76c3c42fbe91d5aa",
+        "epoch-source-65c467f89dfd01c4-21c48b07113eca06",
+        "epoch-source-65c467f89dfd01c4-4d61d61d0e1cf625",
+        "epoch-source-675395670a3f078f-ca8fe11455f63ff4",
+        "epoch-source-b483922351a8cc85-6c68433da9de4422",
+        "epoch-source-d26a6c5c8af64e2b-271e08676cbf0897",
+        "epoch-source-d26a6c5c8af64e2b-2820f8e22d0f4db5",
+        "epoch-source-d26a6c5c8af64e2b-c3c68eceea0264eb",
+        "epoch-source-d26a6c5c8af64e2b-cc66e9295c6ec2ba",
+        "epoch-source-d26a6c5c8af64e2b-ffdcc0422b3b8a80",
+        "epoch-source-d485b59cdcdb3a61-3873ad80e4486e7c",
+        "epoch-source-d485b59cdcdb3a61-4bd1d0492bf4a6f5",
+        "epoch-source-d485b59cdcdb3a61-661dcff268881c13",
+        "epoch-source-d485b59cdcdb3a61-83c4bffe13ead079",
+        "epoch-source-d485b59cdcdb3a61-b48f62ec1b195265",
+        "epoch-source-d485b59cdcdb3a61-fcc299a617049db6",
+        "epoch-source-d485b59cdcdb3a61-fdd4b1c55faaad9b",
+        "epoch-source-f313b8eb1243925e-1613f6b661c4db16"
+      ],
+      "note": "Actual acquisition comparison; observedAt is not the date construction, operation, or application began.",
+      "id": "facility-observation:7a0299ac0c768d147c074436"
+    },
+    {
+      "sourceGroup": "epoch",
+      "facilityId": "LLF-EPOCH-meta-hyperion",
+      "observedAt": "2026-11-30T09:50:16.904Z",
+      "kind": "facility_details_changed",
+      "changedFields": [
+        "asOf",
+        "events"
+      ],
+      "previousLifecycle": "construction",
+      "lifecycle": "construction",
+      "sourceAsOf": "2026-09-19",
+      "sourceIds": [
+        "epoch-source-0c28f1b3d013cb40-1613f6b661c4db16",
+        "epoch-source-1dfc66d1c7392b0b-271e08676cbf0897",
+        "epoch-source-1dfc66d1c7392b0b-2820f8e22d0f4db5",
+        "epoch-source-1dfc66d1c7392b0b-6c68433da9de4422",
+        "epoch-source-1dfc66d1c7392b0b-c3c68eceea0264eb",
+        "epoch-source-1dfc66d1c7392b0b-cc66e9295c6ec2ba",
+        "epoch-source-1dfc66d1c7392b0b-ffdcc0422b3b8a80",
+        "epoch-source-272ee8840c59b501-4a46b5c376ffc177",
+        "epoch-source-2be9079ea5d314e4-4a1b35b1b0179a3f",
+        "epoch-source-433839119817ce25-f013175edfea357f",
+        "epoch-source-5424316d9d06c215-4a880c04f151d9b1",
+        "epoch-source-5424316d9d06c215-76c3c42fbe91d5aa",
+        "epoch-source-5f5c354747f7858b-3873ad80e4486e7c",
+        "epoch-source-5f5c354747f7858b-4bd1d0492bf4a6f5",
+        "epoch-source-5f5c354747f7858b-661dcff268881c13",
+        "epoch-source-5f5c354747f7858b-83c4bffe13ead079",
+        "epoch-source-5f5c354747f7858b-b48f62ec1b195265",
+        "epoch-source-5f5c354747f7858b-fcc299a617049db6",
+        "epoch-source-5f5c354747f7858b-fdd4b1c55faaad9b",
+        "epoch-source-65c467f89dfd01c4-21c48b07113eca06",
+        "epoch-source-65c467f89dfd01c4-4d61d61d0e1cf625",
+        "epoch-source-675395670a3f078f-ca8fe11455f63ff4"
+      ],
+      "note": "Actual acquisition comparison; observedAt is not the date construction, operation, or application began.",
+      "id": "facility-observation:24ca9c84332a6aaf9c2da01b"
+    },
+    {
+      "sourceGroup": "epoch",
+      "facilityId": "LLF-EPOCH-meta-prometheus",
+      "observedAt": "2026-11-30T09:50:16.904Z",
+      "kind": "facility_details_changed",
+      "changedFields": [
+        "capacityFacts"
+      ],
+      "previousLifecycle": "construction",
+      "lifecycle": "construction",
+      "sourceAsOf": "2026-08-31",
+      "sourceIds": [
+        "epoch-source-272ee8840c59b501-4a46b5c376ffc177",
+        "epoch-source-29d810d263816012-3873ad80e4486e7c",
+        "epoch-source-29d810d263816012-4bd1d0492bf4a6f5",
+        "epoch-source-29d810d263816012-661dcff268881c13",
+        "epoch-source-29d810d263816012-83c4bffe13ead079",
+        "epoch-source-29d810d263816012-b48f62ec1b195265",
+        "epoch-source-29d810d263816012-fcc299a617049db6",
+        "epoch-source-29d810d263816012-fdd4b1c55faaad9b",
+        "epoch-source-2be9079ea5d314e4-4a1b35b1b0179a3f",
+        "epoch-source-433839119817ce25-f013175edfea357f",
+        "epoch-source-47bd1ac3ac7aaf50-1613f6b661c4db16",
+        "epoch-source-5424316d9d06c215-4a880c04f151d9b1",
+        "epoch-source-5424316d9d06c215-76c3c42fbe91d5aa",
+        "epoch-source-65c467f89dfd01c4-21c48b07113eca06",
+        "epoch-source-65c467f89dfd01c4-4d61d61d0e1cf625",
+        "epoch-source-675395670a3f078f-ca8fe11455f63ff4",
+        "epoch-source-d744aac8f0ec4ead-271e08676cbf0897",
+        "epoch-source-d744aac8f0ec4ead-2820f8e22d0f4db5",
+        "epoch-source-d744aac8f0ec4ead-6c68433da9de4422",
+        "epoch-source-d744aac8f0ec4ead-c3c68eceea0264eb",
+        "epoch-source-d744aac8f0ec4ead-cc66e9295c6ec2ba",
+        "epoch-source-d744aac8f0ec4ead-ffdcc0422b3b8a80"
+      ],
+      "note": "Actual acquisition comparison; observedAt is not the date construction, operation, or application began.",
+      "id": "facility-observation:ad830ecb81d70f7d51441d17"
     }
   ],
-  "generatedAt": "2026-11-23T08:58:58.079Z"
+  "generatedAt": "2026-11-30T09:50:20.458Z"
 }
