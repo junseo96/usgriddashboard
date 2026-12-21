@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T16:21:12.588885Z",
+  "generatedAt": "2026-12-21T07:53:21.424608Z",
   "provider": "kardashev",
   "records": [
     {
@@ -1459,16 +1459,16 @@
     }
   ],
   "collection": {
-    "startedAt": "2026-12-14T16:21:11.822661Z",
-    "completedAt": "2026-12-14T16:21:12.588885Z",
+    "startedAt": "2026-12-21T07:53:21.075762Z",
+    "completedAt": "2026-12-21T07:53:21.424608Z",
     "status": "success",
-    "lastSuccessAt": "2026-12-14T16:21:12.588885Z",
+    "lastSuccessAt": "2026-12-21T07:53:21.424608Z",
     "addedCount": 0,
     "error": null,
     "endpointReceipts": [
       {
         "url": "https://data.kardashevlabs.org/ercot/large-load/history",
-        "fetchedAt": "2026-12-14T16:21:12.153836Z",
+        "fetchedAt": "2026-12-21T07:53:21.290599Z",
         "httpStatus": 200,
         "sha256": "70824ecbaf84550b5ac22d6af28c6860fcd398e9bfbebabbddfc9d869e02d02d",
         "bytes": 16426,
@@ -1476,7 +1476,7 @@
       },
       {
         "url": "https://data.kardashevlabs.org/ercot/large-load/latest",
-        "fetchedAt": "2026-12-14T16:21:12.586858Z",
+        "fetchedAt": "2026-12-21T07:53:21.422773Z",
         "httpStatus": 200,
         "sha256": "a0edd0788f007acdfb4718f13dcc0773d9d219db1becf72315f90ce24d156763",
         "bytes": 1162,
