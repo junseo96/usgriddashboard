@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "industrial",
-  "generatedAt": "2026-12-21T07:13:48.441Z",
+  "generatedAt": "2026-12-28T08:02:15.218Z",
   "sources": [
     {
       "id": "industrial-doe-index-151f84db6df2",
@@ -9,6 +9,16 @@
       "url": "https://www.energy.gov/invest",
       "retrievedAt": "2026-12-07T09:47:04.742Z",
       "sha256": "151f84db6df27519ab21fdc41d475918e2b75f460a1fed5ea848c1e47a008bb3",
+      "publishedAt": null,
+      "excerpt": "Last update: 1-15-25",
+      "sourceAsOf": "2025-01-15"
+    },
+    {
+      "id": "industrial-doe-index-4310548183df",
+      "name": "DOE clean energy manufacturing investment map",
+      "url": "https://www.energy.gov/invest",
+      "retrievedAt": "2026-12-28T08:02:03.152Z",
+      "sha256": "4310548183dfd9f6bf8ba6229cbd3279cff66f0e4fe00833b9a946afb9623243",
       "publishedAt": null,
       "excerpt": "Last update: 1-15-25",
       "sourceAsOf": "2025-01-15"
@@ -189,6 +199,16 @@
       "url": "https://www.energy.gov/invest/map-methodology",
       "retrievedAt": "2026-10-12T09:12:33.212Z",
       "sha256": "489ae07468a248865fe8808cce314f0a2137bd5cb5b10be1e73a8024ada6c7f9",
+      "publishedAt": null,
+      "excerpt": "Many facilities are conditional on financing, funding, site control, and other facts. Inclusion on this map does not imply that these facilities will come online as reported.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-doe-methodology-56f1098b52da",
+      "name": "DOE map methodology and conditional-project limitation",
+      "url": "https://www.energy.gov/invest/map-methodology",
+      "retrievedAt": "2026-12-28T08:02:05.757Z",
+      "sha256": "56f1098b52da55aa38de615730a728c517e048a2485720c81a35491a969dccdd",
       "publishedAt": null,
       "excerpt": "Many facilities are conditional on financing, funding, site control, and other facts. Inclusion on this map does not imply that these facilities will come online as reported.",
       "sourceAsOf": null
@@ -379,6 +399,16 @@
       "url": "https://www.nist.gov/chips/infinera-pennsylvania-bethlehem",
       "retrievedAt": "2026-10-12T08:42:43.998Z",
       "sha256": "9dee36e83806ded66c57b92404ae2540e46a156b4edf46623d5376956be6a257",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Infinera up to $93 million in direct funding to support the construction of a new fab in San Jose, California, and a new advanced test and packaging facility in Bethlehem, Pennsylvania.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-003dfb42d05e-9ea1e18986cf",
+      "name": "Official manufacturing project source — Nokia",
+      "url": "https://www.nist.gov/chips/infinera-pennsylvania-bethlehem",
+      "retrievedAt": "2026-12-28T08:02:09.781Z",
+      "sha256": "9ea1e18986cfced95feed06be36d0f1df648fe2a0b0a903d257558054b804bb5",
       "publishedAt": null,
       "excerpt": "The U.S. Department of Commerce awarded Infinera up to $93 million in direct funding to support the construction of a new fab in San Jose, California, and a new advanced test and packaging facility in Bethlehem, Pennsylvania.",
       "sourceAsOf": null
@@ -584,6 +614,16 @@
       "sourceAsOf": "2026-03-26"
     },
     {
+      "id": "industrial-primary-08f0bb718a4a-f0421fdfecc8",
+      "name": "Official manufacturing project source — Lumentum",
+      "url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-New-U-S--Manufacturing-Facility-to-Produce-Advanced-Lasers-for-the-Worlds-Largest-AI-Data-Centers/default.aspx",
+      "retrievedAt": "2026-12-28T08:02:07.930Z",
+      "sha256": "f0421fdfecc82744bfa751794cebc56f38dc5aa57e6f948564b11979e4e9623f",
+      "publishedAt": "2026-03-26",
+      "excerpt": "Lumentum - Lumentum Announces New U.S. Manufacturing Facility to Produce Advanced Lasers for the World’s Largest AI Data Centers Skip to main content Overview Governance Corporate Governance Executive Management Board of Directors Committee Composition News Releases Quarterly Results SEC Filings Events Events Presentations Stock Info Stock Quote Analyst Coverage Convertible Notes Resources Investor FAQs Investor Email Alerts News Details View All News Lumentum Announces New U.S. Manufacturing Facility to Produce Advanced Lasers for the World’s Largest AI Data Centers March 26, 2026 Download (opens in new window) North Carolina site expands domestic production of Indium Phosphide (InP) devices SAN JOSE, Calif.--(BUSINESS WIRE)-- Lumentum Holdings Inc. (“Lumentum”), a global leader in optical and photonic solutions for cloud and networking applications, today announced plans to establish a | will be retrofitted to manufacture Lumentum",
+      "sourceAsOf": "2026-03-26"
+    },
+    {
       "id": "industrial-primary-0d0ac18e80fa-56ce9c5daee7",
       "name": "Official manufacturing project source — status review",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-opens-fab-9-new-mexico.html",
@@ -599,6 +639,16 @@
       "url": "https://www.ti.com/about-ti/worldwide-manufacturing.html",
       "retrievedAt": "2026-11-09T07:55:02.578Z",
       "sha256": "1a0e1b8bb1a2b9ff7a065569df8f67076ae93207fc835d84f5bf0336aa8f0336",
+      "publishedAt": null,
+      "excerpt": "Worldwide manufacturing | TI.com Home About TI Worldwide manufacturing Home About TI Worldwide manufacturing Worldwide manufacturing Building the next era of semiconductor manufacturing Delivering geopolitically dependable supply Designing and manufacturing innovative products has been at the core of our business for decades. We operate 15 sites around the globe, including wafer fabs, assembly and test factories, and bump and probe facilities, in addition to strategically located product distribution centers. We are expanding our internal operations – building on decades of proven and reliable manufacturing expertise – to provide the assurance of supply our customers need, to get products where and when they need them. What sets us apart Support for growth We’re expanding our global manufacturing footprint with strategic investments in 300mm wafer fabs to support the capacity our custome | The first fab, SM1 is open and in production and construction is complete on the second fab, SM2. | a second 300mm semiconductor wafer fab is under construction on the site",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-116efe11b400-37337c5eaded",
+      "name": "Official manufacturing project source — status review",
+      "url": "https://www.ti.com/about-ti/worldwide-manufacturing.html",
+      "retrievedAt": "2026-12-28T08:02:13.128Z",
+      "sha256": "37337c5eaded25f8dc521eb64625032975736a62ffa189c5ffa5748b766af804",
       "publishedAt": null,
       "excerpt": "Worldwide manufacturing | TI.com Home About TI Worldwide manufacturing Home About TI Worldwide manufacturing Worldwide manufacturing Building the next era of semiconductor manufacturing Delivering geopolitically dependable supply Designing and manufacturing innovative products has been at the core of our business for decades. We operate 15 sites around the globe, including wafer fabs, assembly and test factories, and bump and probe facilities, in addition to strategically located product distribution centers. We are expanding our internal operations – building on decades of proven and reliable manufacturing expertise – to provide the assurance of supply our customers need, to get products where and when they need them. What sets us apart Support for growth We’re expanding our global manufacturing footprint with strategic investments in 300mm wafer fabs to support the capacity our custome | The first fab, SM1 is open and in production and construction is complete on the second fab, SM2. | a second 300mm semiconductor wafer fab is under construction on the site",
       "sourceAsOf": null
@@ -784,6 +834,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-13bfe9942906-8f7efb30d56c",
+      "name": "Official manufacturing project source — Intel",
+      "url": "https://www.nist.gov/chips/intel-corporation-arizona-chandler",
+      "retrievedAt": "2026-12-28T08:02:10.065Z",
+      "sha256": "8f7efb30d56c2e0188399a2b5c9379893826cd1653c47b0ef9edb27ae3334f52",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Intel up to $7.865 billion in direct funding under the CHIPS and Science Act. This funding will support Intel’s expected U.S. investment of nearly $90 billion by the end of the decade, part of the company’s overall $100+ billion expansion plan, to expand capacity and capabilities at its sites in Arizona, New Mexico, Ohio, and Oregon. With this funding, Intel plans to develop a robust domestic semiconductor ecosystem, advancing U.S.-based leading-edge production. As previously announced and with the Department's support, Intel's overall expansion plan is estimated to support approximately 10,000 manufacturing jobs and 20,000 construction jobs across all four states.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-13bfe9942906-afece908b3b1",
       "name": "Official manufacturing project source — Intel",
       "url": "https://www.nist.gov/chips/intel-corporation-arizona-chandler",
@@ -924,6 +984,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-23afcdeefec0-441adb935e83",
+      "name": "Official manufacturing project source — Absolics",
+      "url": "https://www.nist.gov/chips/absolics-georgia-covington",
+      "retrievedAt": "2026-12-28T08:02:08.175Z",
+      "sha256": "441adb935e83cdb2f54b2a03f6606fcc72218ba19239946a892fcad8847ef540",
+      "publishedAt": null,
+      "excerpt": "The Department of Commerce awarded Absolics, a subsidiary of the Korea-based SKC, up to $75 million in direct funding which supports the construction of a 120,000 square-foot facility in Covington, Georgia, and the development of substrates technology for use in semiconductor advanced packaging. This investment in Absolics commercial facility will support the U.S. semiconductor supply chain by manufacturing a new advanced material.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-23afcdeefec0-580bd7d35359",
       "name": "Official manufacturing project source — Absolics",
       "url": "https://www.nist.gov/chips/absolics-georgia-covington",
@@ -1019,6 +1089,16 @@
       "url": "https://www.nist.gov/chips/texas-instruments-utah-lehi",
       "retrievedAt": "2026-12-07T09:47:08.290Z",
       "sha256": "0407c5ab828b97a8f2690dd34a6d98c320b4467a62e33886e26c12f8f1f8aa88",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Texas Instruments (TI) up to $1.61 billion in direct funding under the CHIPS and Science Act to strengthen domestic supply chain resilience, advance our national security, and bolster U.S. competitiveness in current-generation and mature-node semiconductor production. The funding would support TI’s investment of more than $18 billion through the end of decade for the construction of three state-of-the-art fabrication facilities, including two in Texas and one in Utah. The projects are estimated to create more than 2,000 manufacturing jobs and over 20,000 construction jobs over time.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-35cebb2f5e64-0ce057510966",
+      "name": "Official manufacturing project source — Texas Instruments",
+      "url": "https://www.nist.gov/chips/texas-instruments-utah-lehi",
+      "retrievedAt": "2026-12-28T08:02:12.405Z",
+      "sha256": "0ce0575109663d26526582b60c2afd320cd7cbd1ff1a38e0b4512f018b893891",
       "publishedAt": null,
       "excerpt": "The U.S. Department of Commerce awarded Texas Instruments (TI) up to $1.61 billion in direct funding under the CHIPS and Science Act to strengthen domestic supply chain resilience, advance our national security, and bolster U.S. competitiveness in current-generation and mature-node semiconductor production. The funding would support TI’s investment of more than $18 billion through the end of decade for the construction of three state-of-the-art fabrication facilities, including two in Texas and one in Utah. The projects are estimated to create more than 2,000 manufacturing jobs and over 20,000 construction jobs over time.",
       "sourceAsOf": null
@@ -1324,6 +1404,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-3752f9323c24-f083e42140ea",
+      "name": "Official manufacturing project source — X-FAB",
+      "url": "https://www.nist.gov/chips/x-fab-texas-lubbock",
+      "retrievedAt": "2026-12-28T08:02:12.807Z",
+      "sha256": "f083e42140ea9f5f1aba149756d732be48dc9e4e076e24b2ca3c01ad77039d95",
+      "publishedAt": null,
+      "excerpt": "X-Fab (Texas) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/x-fab-texas-lubbock Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum information scienc",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-3752f9323c24-f96df8b4a43a",
       "name": "Official manufacturing project source — X-FAB",
       "url": "https://www.nist.gov/chips/x-fab-texas-lubbock",
@@ -1454,6 +1544,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-3875a62b07d0-b9b30792c1e9",
+      "name": "Official manufacturing project source — BAE Systems",
+      "url": "https://www.nist.gov/chips/bae-systems-inc-new-hampshire-nashua",
+      "retrievedAt": "2026-12-28T08:02:08.445Z",
+      "sha256": "b9b30792c1e98f9044e969f26565a0eb532f5b408cd72d9eb042fba511562bf4",
+      "publishedAt": null,
+      "excerpt": "The Department of Commerce awarded BAE Systems Electronic Systems, a business unit of BAE Systems, Inc., up to $35.5 million in direct funding to support the modernization of the company’s Microelectronics Center in Nashua, New Hampshire, which is designated as a Trusted Foundry by the U.S. Department of Defense. The investment will contribute to a more resilient semiconductor supply chain in the United States and bolster the company’s ability to serve mission-critical U.S. defense programs.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-3875a62b07d0-bbe1cb1c0117",
       "name": "Official manufacturing project source — BAE Systems",
       "url": "https://www.nist.gov/chips/bae-systems-inc-new-hampshire-nashua",
@@ -1549,6 +1649,16 @@
       "url": "https://www.nist.gov/chips/rocket-lab-new-mexico-albuquerque",
       "retrievedAt": "2026-10-26T01:50:46.067Z",
       "sha256": "782678c0f72027a6ab560112a5e344a3c606d88f045843377159eb69b60d8d66",
+      "publishedAt": null,
+      "excerpt": "The Department of Commerce awarded Rocket Lab, the parent company of space power subsidiary provider SolAero Technologies Corp., up to $23.9 million in direct funding to create a more robust and resilient supply of space-grade solar cells that power spacecrafts and satellites. The investment will support a modernization and expansion of Rocket Lab’s solar cell facility in Albuquerque, New Mexico, to increase its production capacity by 50%.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-44ec70b28d3e-8161e7429b8f",
+      "name": "Official manufacturing project source — Rocket Lab (SolAero)",
+      "url": "https://www.nist.gov/chips/rocket-lab-new-mexico-albuquerque",
+      "retrievedAt": "2026-12-28T08:02:11.413Z",
+      "sha256": "8161e7429b8f636ba777627ebe3ace08970c3d12623a90d7e50d434931c0c520",
       "publishedAt": null,
       "excerpt": "The Department of Commerce awarded Rocket Lab, the parent company of space power subsidiary provider SolAero Technologies Corp., up to $23.9 million in direct funding to create a more robust and resilient supply of space-grade solar cells that power spacecrafts and satellites. The investment will support a modernization and expansion of Rocket Lab’s solar cell facility in Albuquerque, New Mexico, to increase its production capacity by 50%.",
       "sourceAsOf": null
@@ -1669,6 +1779,16 @@
       "url": "https://www.nist.gov/chips/globalfoundries-vermont-burlington",
       "retrievedAt": "2026-10-19T01:40:43.561Z",
       "sha256": "2264e61888b04418215ab8a94370af7e3e88fcd8f6fbf908cf3439b4db87acf3",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded GlobalFoundries (GF) up to $1.587 billion in direct funding under the CHIPS and Science Act. The award will bolster U.S. competitiveness in current-generation semiconductor production by supporting the company’s capital investment of approximately $14 billion over the next 10-plus years in its U.S. manufacturing sites in New York and Vermont. The investment includes a new state-of-the-art facility in New York, the capability and capacity expansion of an existing facility in New York, and the modernization of the company’s operations in Vermont. The projects will create approximately 9,000 construction and 1,100 manufacturing jobs across both sites.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-477b847cd8bd-4b6fd57137fc",
+      "name": "Official manufacturing project source — GlobalFoundries",
+      "url": "https://www.nist.gov/chips/globalfoundries-vermont-burlington",
+      "retrievedAt": "2026-12-28T08:02:09.323Z",
+      "sha256": "4b6fd57137fc702a6ff63a76ad6a4a053c6c9f3d4e9e43d89f5c322c00605f9a",
       "publishedAt": null,
       "excerpt": "The U.S. Department of Commerce awarded GlobalFoundries (GF) up to $1.587 billion in direct funding under the CHIPS and Science Act. The award will bolster U.S. competitiveness in current-generation semiconductor production by supporting the company’s capital investment of approximately $14 billion over the next 10-plus years in its U.S. manufacturing sites in New York and Vermont. The investment includes a new state-of-the-art facility in New York, the capability and capacity expansion of an existing facility in New York, and the modernization of the company’s operations in Vermont. The projects will create approximately 9,000 construction and 1,100 manufacturing jobs across both sites.",
       "sourceAsOf": null
@@ -1859,6 +1979,16 @@
       "url": "https://www.nist.gov/chips/macom-massachusetts-lowell",
       "retrievedAt": "2026-11-02T02:08:35.789Z",
       "sha256": "6fc2b6854dd24b2710cde32afb828ed6b724d6b5521cea311f35e3c74ddbae36",
+      "publishedAt": null,
+      "excerpt": "MACOM (Massachusetts) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/macom-massachusetts-lowell Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum inf",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-4837fc060a08-7b0ff22406ac",
+      "name": "Official manufacturing project source — MACOM",
+      "url": "https://www.nist.gov/chips/macom-massachusetts-lowell",
+      "retrievedAt": "2026-12-28T08:02:10.601Z",
+      "sha256": "7b0ff22406acc715b60221487631d67be16b949f5ad2a6501d34c763b82aa932",
       "publishedAt": null,
       "excerpt": "MACOM (Massachusetts) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/macom-massachusetts-lowell Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum inf",
       "sourceAsOf": null
@@ -2134,6 +2264,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-491d233cc075-e5927ee85d48",
+      "name": "Official manufacturing project source — Rogue Valley Microdevices",
+      "url": "https://www.nist.gov/chips/rogue-valley-microdevices-florida-palm-bay",
+      "retrievedAt": "2026-12-28T08:02:11.476Z",
+      "sha256": "e5927ee85d48d45ef390cacf476b913c262666d0af65f0b54baf1b6e27ef5114",
+      "publishedAt": null,
+      "excerpt": "Rogue Valley Microdevices (Florida) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/rogue-valley-microdevices-florida-palm-bay Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Phy",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-491d233cc075-e74ce08868c2",
       "name": "Official manufacturing project source — Rogue Valley Microdevices",
       "url": "https://www.nist.gov/chips/rogue-valley-microdevices-florida-palm-bay",
@@ -2244,6 +2384,16 @@
       "sourceAsOf": "2026-06-09"
     },
     {
+      "id": "industrial-primary-4d504db19501-dfaf227115aa",
+      "name": "Official manufacturing project source — status review",
+      "url": "https://rivian.com/newsroom/article/rivian-begins-r2-public-customer-deliveries",
+      "retrievedAt": "2026-12-28T08:02:07.932Z",
+      "sha256": "dfaf227115aa613ffb8c016d1fd4e08b1edcbe0eb1d514dc708afbc3f8d1812d",
+      "publishedAt": null,
+      "excerpt": "Rivian Begins R2 Public Customer Deliveries, Opens Orders for Reservation Holders Skip To Main Vehicles Charging Technology Discover Gear Shop Demo drive vehicle r1s-design-yours /configurations/builder?MODEL=R1S Design yours primary r1s-explore /r1s/premium Explore ghost R1S Nav R1S orange-lily/nav/01-vehicles/R1S_GLOBAL_NAV_SB_F3Q_v06_20260401 media.rivian.com rivian-main 3 R1S Hover R1S orange-lily/nav/01-vehicles/20250619_Dustin_Aksland_Quad_Tahoe_2530-Final media.rivian.com rivian-main 3 r1s R1S 7-seat SUV built for making memories. From $83,990 r1s vehicle r1t-design-yours /configurations/builder?MODEL=R1T Design yours primary r1t-explore /r1t/premium Explore ghost R1T Nav R1T orange-lily/nav/01-vehicles/R1T_GLOBAL_NAV_SB_F3Q_v06_20260401 media.rivian.com rivian-main 3 R1T Hover R1T orange-lily/nav/01-vehicles/20230428_R1T_Superbloom_4795_g4l0gu media.rivian.com rivian-main 4 r1t R",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-4d504db19501-f6255a391533",
       "name": "Official manufacturing project source — status review",
       "url": "https://rivian.com/newsroom/article/rivian-begins-r2-public-customer-deliveries",
@@ -2252,6 +2402,16 @@
       "publishedAt": "2026-06-09",
       "excerpt": "Rivian Begins R2 Public Customer Deliveries, Opens Orders for Reservation Holders Skip To Main Vehicles Charging Technology Discover Gear Shop Demo drive vehicle r1s-design-yours /configurations/builder?MODEL=R1S Design yours primary r1s-explore /r1s Explore ghost R1S Nav R1S orange-lily/nav/01-vehicles/R1S_GLOBAL_NAV_SB_F3Q_v06_20260401 media.rivian.com rivian-main 3 R1S Hover R1S orange-lily/nav/01-vehicles/20250619_Dustin_Aksland_Quad_Tahoe_2530-Final media.rivian.com rivian-main 3 r1s R1S 7-seat SUV built for making memories. From $83,990 r1s vehicle r1t-design-yours /configurations/builder?MODEL=R1T Design yours primary r1t-explore /r1t Explore ghost R1T Nav R1T orange-lily/nav/01-vehicles/R1T_GLOBAL_NAV_SB_F3Q_v06_20260401 media.rivian.com rivian-main 3 R1T Hover R1T orange-lily/nav/01-vehicles/20230428_R1T_Superbloom_4795_g4l0gu media.rivian.com rivian-main 4 r1t R1T Built for wha | Rivian is constructing a second manufacturing facility in Stanton Springs, Georgia | R2 vehicles have been rolling off the production line at the company's Normal, Illinois manufacturing facility",
       "sourceAsOf": "2026-06-09"
+    },
+    {
+      "id": "industrial-primary-50ea577a0d3e-002d228ed250",
+      "name": "Official manufacturing project source — Intel",
+      "url": "https://www.nist.gov/chips/intel-corporation-ohio-new-albany",
+      "retrievedAt": "2026-12-28T08:02:10.214Z",
+      "sha256": "002d228ed250bf8354db58a5d3b2bd17628b9936a845096b92f530a8e3379382",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Intel up to $7.865 billion in direct funding under the CHIPS and Science Act. This funding will support Intel’s expected U.S. investment of nearly $90 billion by the end of the decade, part of the company’s overall $100+ billion expansion plan, to expand capacity and capabilities at its sites in Arizona, New Mexico, Ohio, and Oregon. With this funding, Intel plans to develop a robust domestic semiconductor ecosystem, advancing U.S.-based leading-edge production. As previously announced and with the Department's support, Intel's overall expansion plan is estimated to support approximately 10,000 manufacturing jobs and 20,000 construction jobs across all four states.",
+      "sourceAsOf": null
     },
     {
       "id": "industrial-primary-50ea577a0d3e-027923194d31",
@@ -2564,6 +2724,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-52ca0b0a770e-e8dbca3a64a0",
+      "name": "Official manufacturing project source — Edwards Vacuum",
+      "url": "https://www.nist.gov/chips/edwards-vacuum-new-york-genesee-county",
+      "retrievedAt": "2026-12-28T08:02:09.204Z",
+      "sha256": "e8dbca3a64a066ae1ffc666890aae6f8ebbc5f79ac8ce651f4cbc81f62726c7f",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Edwards Vacuum up to $18 million in direct funding to support the construction of a greenfield state-of-the-art manufacturing facility in Genessee County, New York to produce dry vacuum pumps.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-52ca0b0a770e-e93256cb18e4",
       "name": "Official manufacturing project source — Edwards Vacuum",
       "url": "https://www.nist.gov/chips/edwards-vacuum-new-york-genesee-county",
@@ -2734,6 +2904,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-55a2aaad6860-e5ecc7b43dcf",
+      "name": "Official manufacturing project source — Micron",
+      "url": "https://www.nist.gov/chips/micron-idaho-boise",
+      "retrievedAt": "2026-12-28T08:02:11.113Z",
+      "sha256": "e5ecc7b43dcfbca4db4d5bd6ca9c90956ab21ab58b96f80952873b441481dfd2",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Micron Technology Inc. (“Micron”), through its subsidiaries, Micron Idaho Semiconductor Manufacturing (TRITON), LLC and Micron New York Semiconductor Manufacturing LLC, direct funding under the CHIPS and Science Act. This funding will support Micron’s two-decade vision to invest approximately $100 billion in New York and $50 billion in Idaho, which will help the U.S. grow its share of advanced memory manufacturing from less than 2% today to approximately 10% by calendar year 2035. With this funding, Micron plans to expand the development and production of the most advanced memory semiconductor technology in New York and Idaho, which is expected to create approximately 23,000 direct jobs.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-575d43dba768-2f56e52bde0f",
       "name": "Official manufacturing project source — status review",
       "url": "https://semiconductor.samsung.com/us/sas/company/taylor/",
@@ -2854,6 +3034,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-575d43dba768-abb581a09836",
+      "name": "Official manufacturing project source — status review",
+      "url": "https://semiconductor.samsung.com/us/sas/company/taylor/",
+      "retrievedAt": "2026-12-28T08:02:08.025Z",
+      "sha256": "abb581a09836c85e05591f3113b703dc9c82e202d5f625f9e97333e069509b2e",
+      "publishedAt": null,
+      "excerpt": "Taylor | US Fab | Samsung Semiconductor Global Skip to content Select your country or region to find out what content fits your location Remember for next time? 언어를 선택해주세요 Global / English 한국 / 한국어 中国大陆 / 中文 日本 / 日本語 Continue Products Products Type Applications DRAM Overview DDR HBM GDDR LPDDR SSD Overview PC SSD Datacenter SSD Enterprise SSD Automotive SSD eStorage Overview UFS eMMC CXL Memory Overview CMM-D MCP Overview uMCP eMCP Processor Overview Mobile Processor Automotive Processor Wearable Processor Modem RF UWB Wi-Fi/Bluetooth Image Sensor Overview Mobile Image Sensor Automotive Image Sensor Global Shutter Sensor ToF Sensor Display IC Overview Mobile DDI Panel DDI Security Solution Overview Payment Biometric Card NFC eSE/eSIM/SIM Mobile & IoT SE Power IC Overview Mobile Power IC Accessory Power IC Memory Power IC Display AI Server Automotive Network Mobile Lifestyle Support Quali",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-575d43dba768-bdb8022c071f",
       "name": "Official manufacturing project source — status review",
       "url": "https://semiconductor.samsung.com/us/sas/company/taylor/",
@@ -2929,6 +3119,16 @@
       "url": "https://www.ti.com/about-ti/company/ti-at-a-glance/manufacturing/richardson.html",
       "retrievedAt": "2026-11-16T07:57:38.201Z",
       "sha256": "b58fa6544f767ed0cb67319a7ba354900da855376acd3fa041b8f940c19a13af",
+      "publishedAt": null,
+      "excerpt": "Richardson, Texas: 300mm wafer fabs | TI.com Home About TI Worldwide manufacturing Richardson, Texas: 300mm wafer fabs Home About TI Worldwide manufacturing Richardson, Texas: 300mm wafer fabs Richardson, Texas: 300mm wafer fabs Building the next era of semiconductor manufacturing Manufacturing in Richardson, Texas Our two 300-milimeter semiconductor wafer fabrication plants in Richardson, Texas, will manufacture more than 100 million analog chips every day that will go into electronics everywhere. Our newest fab (RFAB2) started production in September 2022 and is connected to our first fab in Richardson (RFAB1), which opened as the world’s first 300mm analog wafer fab in 2009. The investment will support our customers’ demand for decades to come. Two 300mm wafer fabs We began operating in Richardson in 2009, as the world's first 300mm analog wafer fab. In 2022, we completed construction | Both wafer fabs are currently in production.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-59751b64cb0a-b6674a96d8f9",
+      "name": "Official manufacturing project source — Texas Instruments",
+      "url": "https://www.ti.com/about-ti/company/ti-at-a-glance/manufacturing/richardson.html",
+      "retrievedAt": "2026-12-28T08:02:13.020Z",
+      "sha256": "b6674a96d8f962acc250e3eac1f585574b78304fcd1e912cf854432c91e49c9e",
       "publishedAt": null,
       "excerpt": "Richardson, Texas: 300mm wafer fabs | TI.com Home About TI Worldwide manufacturing Richardson, Texas: 300mm wafer fabs Home About TI Worldwide manufacturing Richardson, Texas: 300mm wafer fabs Richardson, Texas: 300mm wafer fabs Building the next era of semiconductor manufacturing Manufacturing in Richardson, Texas Our two 300-milimeter semiconductor wafer fabrication plants in Richardson, Texas, will manufacture more than 100 million analog chips every day that will go into electronics everywhere. Our newest fab (RFAB2) started production in September 2022 and is connected to our first fab in Richardson (RFAB1), which opened as the world’s first 300mm analog wafer fab in 2009. The investment will support our customers’ demand for decades to come. Two 300mm wafer fabs We began operating in Richardson in 2009, as the world's first 300mm analog wafer fab. In 2022, we completed construction | Both wafer fabs are currently in production.",
       "sourceAsOf": null
@@ -3094,6 +3294,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-5a3390455939-c0c13ce7ff42",
+      "name": "Official manufacturing project source — Corning",
+      "url": "https://www.nist.gov/chips/corning-new-york-canton",
+      "retrievedAt": "2026-12-28T08:02:09.112Z",
+      "sha256": "c0c13ce7ff428832e5a951004c75a15287fd9ea45e4d9c73b4826cfc4246381a",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce has awarded Corning up to $32 million in direct funding to support the company’s expansion of its existing manufacturing facility in Canton, New York.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-5a3390455939-c6d49e699c1f",
       "name": "Official manufacturing project source — Corning",
       "url": "https://www.nist.gov/chips/corning-new-york-canton",
@@ -3249,6 +3459,16 @@
       "url": "https://www.nist.gov/chips/macom-north-carolina-durham",
       "retrievedAt": "2026-12-14T15:36:04.263Z",
       "sha256": "80e613e692502bfe8796f08f9a26675f3999f866228249a1976364b799a2775e",
+      "publishedAt": null,
+      "excerpt": "MACOM (North Carolina) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/macom-north-carolina-durham Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum i",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-661ae75792f2-8ebfe8c6f01e",
+      "name": "Official manufacturing project source — MACOM",
+      "url": "https://www.nist.gov/chips/macom-north-carolina-durham",
+      "retrievedAt": "2026-12-28T08:02:10.620Z",
+      "sha256": "8ebfe8c6f01ede558fb09fe520b1b738183939392aefbaf065dacdc3e486e9fd",
       "publishedAt": null,
       "excerpt": "MACOM (North Carolina) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/macom-north-carolina-durham Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum i",
       "sourceAsOf": null
@@ -3504,6 +3724,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-6b9d1ab5e0c3-36402824d6a2",
+      "name": "Official manufacturing project source — Entegris",
+      "url": "https://www.nist.gov/chips/entegris-colorado-colorado-springs",
+      "retrievedAt": "2026-12-28T08:02:09.257Z",
+      "sha256": "36402824d6a2069cea3a109313af1948f732f3a6c463573e9fb0094351981800",
+      "publishedAt": null,
+      "excerpt": "The Department of Commerce awarded Entegris up to $77 million in direct funding to support the construction of a state-of-the-art manufacturing center in Colorado Springs, Colorado. The center is being built in multiple phases: the first phase will support the production of Front Opening Unified Pods (FOUPs) and liquid filter membranes, and the second phase is expected to support the production of advanced liquid filters and fluid handling solutions. In addition to the manufacturing center, Entegris is committed to further expanding its R&D capabilities in the United States by the end of the decade. This investment will onshore critical semiconductor supply chain materials and solutions for leading-edge chip production.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-6b9d1ab5e0c3-42cb7180a1e0",
       "name": "Official manufacturing project source — Entegris",
       "url": "https://www.nist.gov/chips/entegris-colorado-colorado-springs",
@@ -3754,6 +3984,16 @@
       "sourceAsOf": "2025-06-12"
     },
     {
+      "id": "industrial-primary-6db62a5ec909-bab78681ab9b",
+      "name": "Official manufacturing project source — status review",
+      "url": "https://investors.micron.com/news-releases/news-release-details/micron-and-trump-administration-announce-expanded-us-investments",
+      "retrievedAt": "2026-12-28T08:02:07.931Z",
+      "sha256": "bab78681ab9b69bc0b0791e4513749df14a5121c19e842b75ce118afc0984692",
+      "publishedAt": "2025-06-12",
+      "excerpt": "Micron Technology, Inc. - Micron and Trump Administration Announce Expanded U.S. Investments in Leading-Edge DRAM Manufacturing and R&D Skip to main content AI Design Tools Blog Investors Careers language clear menu clear Products Market & Industries Partners Sales & Support About Investors Search Micron Technology search search Suggested Search See all Recent Search search Products Memory HBM DRAM components DRAM modules LPDDR components LPDDR modules CXL GDDR Data center Storage Data center SSDs Client SSD Automotive and industrial SSD All SSDs Managed NAND NAND flash NOR flash Memory cards Multichip packages e.MMC-based MCP uMCP NAND-based MCP Technology leadership 1γ DRAM technology G9 NAND technology Design tools FBGA and part decoder DRAM power calculators NAND power calculator Simulation models Chipset compatibility guide Serial presence-detect tool Cross-reference tools UFSparm S | Micron has already achieved key construction milestones on its first Idaho fab",
+      "sourceAsOf": "2025-06-12"
+    },
+    {
       "id": "industrial-primary-6db62a5ec909-c5d5dfcb2fd4",
       "name": "Official manufacturing project source — status review",
       "url": "https://investors.micron.com/news-releases/news-release-details/micron-and-trump-administration-announce-expanded-us-investments",
@@ -3894,6 +4134,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-75dc123fa557-65791262d0d5",
+      "name": "Official manufacturing project source — Intel",
+      "url": "https://www.nist.gov/chips/intel-corporation-oregon-hillsboro",
+      "retrievedAt": "2026-12-28T08:02:10.226Z",
+      "sha256": "65791262d0d54a638491b1e5f9e11f9220da8ac3c5c93221f9ba06a4a868efb8",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Intel up to $7.865 billion in direct funding under the CHIPS and Science Act. This funding will support Intel’s expected U.S. investment of nearly $90 billion by the end of the decade, part of the company’s overall $100+ billion expansion plan, to expand capacity and capabilities at its sites in Arizona, New Mexico, Ohio, and Oregon. With this funding, Intel plans to develop a robust domestic semiconductor ecosystem, advancing U.S.-based leading-edge production. As previously announced and with the Department's support, Intel's overall expansion plan is estimated to support approximately 10,000 manufacturing jobs and 20,000 construction jobs across all four states.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-75dc123fa557-7b701a0c8a73",
       "name": "Official manufacturing project source — Intel",
       "url": "https://www.nist.gov/chips/intel-corporation-oregon-hillsboro",
@@ -3979,6 +4229,16 @@
       "url": "https://www.nist.gov/chips/infinera-california-san-jose",
       "retrievedAt": "2026-11-16T07:57:35.575Z",
       "sha256": "32f018e2baca2db755ccef369a5c9c3496965f370ba5f0cab36499989c619088",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Infinera up to $93 million in direct funding to support the construction of a new fab in San Jose, California, and a new advanced test and packaging facility in Bethlehem, Pennsylvania.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-77371b694eaf-3a4318ce6e8c",
+      "name": "Official manufacturing project source — Nokia",
+      "url": "https://www.nist.gov/chips/infinera-california-san-jose",
+      "retrievedAt": "2026-12-28T08:02:09.752Z",
+      "sha256": "3a4318ce6e8cfdc6a89a37b52c54fb7451443f7d7d89965f9a74e02e78e0b6d4",
       "publishedAt": null,
       "excerpt": "The U.S. Department of Commerce awarded Infinera up to $93 million in direct funding to support the construction of a new fab in San Jose, California, and a new advanced test and packaging facility in Bethlehem, Pennsylvania.",
       "sourceAsOf": null
@@ -4214,6 +4474,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-7866a15332df-9541438ef741",
+      "name": "Official manufacturing project source — SK hynix",
+      "url": "https://www.nist.gov/chips/sk-hynix-indiana-west-lafayette",
+      "retrievedAt": "2026-12-28T08:02:12.048Z",
+      "sha256": "9541438ef7414f3adc4438c680d2e187b6df5aa331c33278b058fc2c6e23a786",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded SK hynix up to $458 million in direct funding under the CHIPS and Science Act to establish a high-bandwidth memory (HBM) advanced packaging fabrication and research and development (R&D) facility. This funding will support and build upon SK hynix’s investment of approximately $3.87 billion in West Lafayette, Indiana, to build a memory packaging plant for artificial intelligence (AI) products and an advanced packaging R&D facility.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-7866a15332df-a044f782d70c",
       "name": "Official manufacturing project source — SK hynix",
       "url": "https://www.nist.gov/chips/sk-hynix-indiana-west-lafayette",
@@ -4329,6 +4599,16 @@
       "url": "https://www.nist.gov/chips/skywater-technology-minnesota-bloomington",
       "retrievedAt": "2026-12-14T15:36:05.751Z",
       "sha256": "9624c1e8989a5eee161d388cd099cb2a7c5d7339566611a4f4455b2d231b00fd",
+      "publishedAt": null,
+      "excerpt": "SkyWater Technology (Minnesota) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/skywater-technology-minnesota-bloomington Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-7bcef72c4892-a6b1d685a973",
+      "name": "Official manufacturing project source — SkyWater",
+      "url": "https://www.nist.gov/chips/skywater-technology-minnesota-bloomington",
+      "retrievedAt": "2026-12-28T08:02:12.116Z",
+      "sha256": "a6b1d685a97315aa6c2ef0334185e51a527ce74338a9583167a319faf54451b9",
       "publishedAt": null,
       "excerpt": "SkyWater Technology (Minnesota) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/skywater-technology-minnesota-bloomington Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics",
       "sourceAsOf": null
@@ -4459,6 +4739,16 @@
       "url": "https://www.nist.gov/chips/samsung-electronics-texas-taylor",
       "retrievedAt": "2026-11-30T09:50:14.865Z",
       "sha256": "2854c31578dfc943113686091a637fdf1bdb42a0416bfbfd955f6e7214cf90ef",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Samsung Austin Semiconductor, LLC, a subsidiary of Samsung Electronics (Samsung), up to $4.745 billion in direct funding under the CHIPS and Science Act to strengthen the resilience of the U.S. semiconductor supply chain, advance U.S. technology leadership, and fuel U.S. global competitiveness. Samsung – the only leading-edge semiconductor company that is a leader in both advanced memory and advanced logic technologies – is expected to invest over $37 billion dollars in the region in the coming years, and the investment would support the creation of over 15,000 jobs.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-7fa761515026-2d455971ad1c",
+      "name": "Official manufacturing project source — Samsung",
+      "url": "https://www.nist.gov/chips/samsung-electronics-texas-taylor",
+      "retrievedAt": "2026-12-28T08:02:11.999Z",
+      "sha256": "2d455971ad1cb9cde0e3a74b4ccfcf31998f41b65d4f63a4ef28b44bbf71f0dd",
       "publishedAt": null,
       "excerpt": "The U.S. Department of Commerce awarded Samsung Austin Semiconductor, LLC, a subsidiary of Samsung Electronics (Samsung), up to $4.745 billion in direct funding under the CHIPS and Science Act to strengthen the resilience of the U.S. semiconductor supply chain, advance U.S. technology leadership, and fuel U.S. global competitiveness. Samsung – the only leading-edge semiconductor company that is a leader in both advanced memory and advanced logic technologies – is expected to invest over $37 billion dollars in the region in the coming years, and the investment would support the creation of over 15,000 jobs.",
       "sourceAsOf": null
@@ -4674,6 +4964,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-90f63283a206-74e461aad762",
+      "name": "Official manufacturing project source — Micron",
+      "url": "https://www.nist.gov/chips/micron-virginia-manassas",
+      "retrievedAt": "2026-12-28T08:02:11.164Z",
+      "sha256": "74e461aad76215b2887b6573538394af85efc1c7e68ec71f7e8a873a2e5c0632",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce has awarded Micron Virginia Semiconductor Manufacturing LLC, a wholly-owned subsidiary of Micron Technology Inc. (“Micron”) direct funding under the CHIPS and Science Act. This funding will enable Micron to expand and modernize its existing chip fabrication facility in Manassas, Virginia to onshore Micron’s 1-alpha DRAM technology. This project will greatly improve supply chain resiliency for automotive and industrial markets, as well as secure capacity of critical legacy memory for aerospace and defense.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-90f63283a206-7c45ff192c40",
       "name": "Official manufacturing project source — Micron",
       "url": "https://www.nist.gov/chips/micron-virginia-manassas",
@@ -4874,6 +5174,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-a3a7bba5b738-401f2bdb2876",
+      "name": "Official manufacturing project source — status review",
+      "url": "https://www.hmgma.com/2026/06/03/hmgma-and-kia-america-celebrate-production-of-kia-sportage-hybrid/",
+      "retrievedAt": "2026-12-28T08:02:08.079Z",
+      "sha256": "401f2bdb2876e436bf44fc04b210d88786a7c731b0054449c4a4293778836236",
+      "publishedAt": null,
+      "excerpt": "HMGMA and Kia America Celebrate Production of Kia Sportage Hybrid - HMGMA Skip to main content HMGMA Careers Search Home About Us Leadership Who We Are Mission and Vision Our Products HMGMA Careers HMGMA Careers Equipment Maintenance Apprenticeship HMGMA Internship Opportunities Preferred Pathway to Employment News Tours Contact Us HMGMA and Kia America Celebrate Production of Kia Sportage Hybrid Ellabell, GA | June 2, 2026 June 3, 2026 | General , News , Press Releases HMGMA and Kia America Celebrate Production of Kia Sportage Hybrid ELLABELL, GA — Today Hyundai Motor Group Metaplant America (HMGMA) and Kia America (KUS) celebrated the start of production for its newest vehicle, marking three major milestones for the advanced manufacturing facility: the first Kia model, the first hybrid electric vehicle (HEV), and the third vehicle to be produced at the site. The Kia Sportage Hybrid now",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-a3a7bba5b738-534e9f8f823b",
       "name": "Official manufacturing project source — status review",
       "url": "https://www.hmgma.com/2026/06/03/hmgma-and-kia-america-celebrate-production-of-kia-sportage-hybrid/",
@@ -5009,6 +5319,16 @@
       "url": "https://newsroom.ibm.com/2026-09-16-anderon,-an-ibm-company,-finalizes-agreement-with-the-u-s-department-of-commerce-for-a-1-billion-chips-award-to-accelerate-r-d-for-u-s-based-pure-play-quantum-foundry",
       "retrievedAt": "2026-11-23T08:58:45.841Z",
       "sha256": "7344cfb535e29b08c2637f32a0d3ff6b67a6b0fe7beff40160479170b764861a",
+      "publishedAt": "2026-09-16",
+      "excerpt": "Anderon, an IBM Company, Finalizes Agreement with the U.S. Department of Commerce for a $1 Billion CHIPS Award to Accelerate R&D for U.S.-Based Pure-Play Quantum Foundry IBM Logo Submit IBM Newsroom News All press releases TechXchange 2026 IBM Think 2026 Artificial intelligence Hybrid cloud Research and innovation Corporate Social impact Mergers & acquisitions Media resources Asset gallery B-roll gallery Media contact Global newsrooms Inside IBM Leadership IBM boilerplate Investor relations Annual report Analyst reports CSR IBM policy Awards Blog IBM blog IBM Research blog securityintelligence.com Subscribe All press releases Anderon, an IBM Company, Finalizes Agreement with the U.S. Department of Commerce for a $1 Billion CHIPS Award to Accelerate R&D for U.S.-Based Pure-Play Quantum Foundry Funding for Anderon to help scale and expand access to quantum wafer technology Sep 16, 2026 ALB | the first quantum wafers now running through its manufacturing facility",
+      "sourceAsOf": "2026-09-16"
+    },
+    {
+      "id": "industrial-primary-a4cb47e564fc-8d5ab62bbb63",
+      "name": "Official manufacturing project source — Anderon",
+      "url": "https://newsroom.ibm.com/2026-09-16-anderon,-an-ibm-company,-finalizes-agreement-with-the-u-s-department-of-commerce-for-a-1-billion-chips-award-to-accelerate-r-d-for-u-s-based-pure-play-quantum-foundry",
+      "retrievedAt": "2026-12-28T08:02:07.931Z",
+      "sha256": "8d5ab62bbb6341feb0f08fb6d9e2d6ca53d09eb2866ff88b03a27fe495e20d35",
       "publishedAt": "2026-09-16",
       "excerpt": "Anderon, an IBM Company, Finalizes Agreement with the U.S. Department of Commerce for a $1 Billion CHIPS Award to Accelerate R&D for U.S.-Based Pure-Play Quantum Foundry IBM Logo Submit IBM Newsroom News All press releases TechXchange 2026 IBM Think 2026 Artificial intelligence Hybrid cloud Research and innovation Corporate Social impact Mergers & acquisitions Media resources Asset gallery B-roll gallery Media contact Global newsrooms Inside IBM Leadership IBM boilerplate Investor relations Annual report Analyst reports CSR IBM policy Awards Blog IBM blog IBM Research blog securityintelligence.com Subscribe All press releases Anderon, an IBM Company, Finalizes Agreement with the U.S. Department of Commerce for a $1 Billion CHIPS Award to Accelerate R&D for U.S.-Based Pure-Play Quantum Foundry Funding for Anderon to help scale and expand access to quantum wafer technology Sep 16, 2026 ALB | the first quantum wafers now running through its manufacturing facility",
       "sourceAsOf": "2026-09-16"
@@ -5224,6 +5544,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-a68fd76d83ea-b6bb5b94c7b2",
+      "name": "Official manufacturing project source — Micron",
+      "url": "https://www.nist.gov/chips/micron-new-york-clay",
+      "retrievedAt": "2026-12-28T08:02:11.149Z",
+      "sha256": "b6bb5b94c7b2733dbd8d133e01813eb678321d3ec320ddf8ef5e06eaa68b9c76",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Micron Technology Inc. (“Micron”), through its subsidiaries, Micron Idaho Semiconductor Manufacturing (TRITON) LLC and Micron New York Semiconductor Manufacturing LLC, direct funding under the CHIPS and Science Act. This funding will support Micron’s two-decade vision to invest approximately $100 billion in New York and $50 billion in Idaho, which will help the U.S. grow its share of advanced memory manufacturing from less than 2% today to approximately 10% by calendar year 2035. With this funding, Micron plans to expand the development and production of the most advanced memory semiconductor technology in New York and Idaho, which is expected to create approximately 23,000 direct jobs.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-a68fd76d83ea-bf7d24812cb2",
       "name": "Official manufacturing project source — Micron",
       "url": "https://www.nist.gov/chips/micron-new-york-clay",
@@ -5309,6 +5639,16 @@
       "url": "https://www.nist.gov/chips/intel-corporation-new-mexico-rio-rancho",
       "retrievedAt": "2026-10-12T08:42:44.439Z",
       "sha256": "4e0a167361120f3187b605d765a803aa7953226b39709379cfff82f995822183",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Intel up to $7.865 billion in direct funding under the CHIPS and Science Act. This funding will support Intel’s expected U.S. investment of nearly $90 billion by the end of the decade, part of the company’s overall $100+ billion expansion plan, to expand capacity and capabilities at its sites in Arizona, New Mexico, Ohio, and Oregon. With this funding, Intel plans to develop a robust domestic semiconductor ecosystem, advancing U.S.-based leading-edge production. As previously announced and with the Department's support, Intel's overall expansion plan is estimated to support approximately 10,000 manufacturing jobs and 20,000 construction jobs across all four states.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-a9a7ed092782-6a0b00118298",
+      "name": "Official manufacturing project source — Intel",
+      "url": "https://www.nist.gov/chips/intel-corporation-new-mexico-rio-rancho",
+      "retrievedAt": "2026-12-28T08:02:10.180Z",
+      "sha256": "6a0b00118298f52d298e880b5cc64e8fbc4857535a921ee1d410694647fb306a",
       "publishedAt": null,
       "excerpt": "The U.S. Department of Commerce awarded Intel up to $7.865 billion in direct funding under the CHIPS and Science Act. This funding will support Intel’s expected U.S. investment of nearly $90 billion by the end of the decade, part of the company’s overall $100+ billion expansion plan, to expand capacity and capabilities at its sites in Arizona, New Mexico, Ohio, and Oregon. With this funding, Intel plans to develop a robust domestic semiconductor ecosystem, advancing U.S.-based leading-edge production. As previously announced and with the Department's support, Intel's overall expansion plan is estimated to support approximately 10,000 manufacturing jobs and 20,000 construction jobs across all four states.",
       "sourceAsOf": null
@@ -5554,6 +5894,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-aae88cd88fbe-aec025a2008e",
+      "name": "Official manufacturing project source — HP",
+      "url": "https://www.nist.gov/chips/hp-inc-oregon-corvallis",
+      "retrievedAt": "2026-12-28T08:02:09.611Z",
+      "sha256": "aec025a2008e746b1eb258e6d76fd0f250de1943caa0cbaf9ca2b3493fc9ce3f",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded up to $53 million in direct funding to HPI Federal LLC under the CHIPS and Science Act to support the expansion and modernization of the existing facility of HP Inc. (“HP”) in Corvallis, Oregon, which is part of HP’s “lab-to-fab” ecosystem in the region that spans from research and development (“R&D”) activities to commercial manufacturing operations. Through this investment, the Department will help enhance U.S. technological leadership by driving innovation of groundbreaking semiconductor technologies that serve important end markets, notably including life sciences.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-aae88cd88fbe-ba2243cd701f",
       "name": "Official manufacturing project source — HP",
       "url": "https://www.nist.gov/chips/hp-inc-oregon-corvallis",
@@ -5694,6 +6044,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-afa4f0e45ff5-a66906b5e8ea",
+      "name": "Official manufacturing project source — Microchip Technology",
+      "url": "https://www.nist.gov/chips/microchip-technology-inc-oregon-gresham",
+      "retrievedAt": "2026-12-28T08:02:11.073Z",
+      "sha256": "a66906b5e8eae05aae416ab4dc20291dc201dbef3397332e8cfa4e8e8a35234d",
+      "publishedAt": null,
+      "excerpt": "Microchip Technology, Inc. (Oregon) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/microchip-technology-inc-oregon-gresham Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physic",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-afa4f0e45ff5-aaac7b54bdd1",
       "name": "Official manufacturing project source — Microchip Technology",
       "url": "https://www.nist.gov/chips/microchip-technology-inc-oregon-gresham",
@@ -5799,6 +6159,16 @@
       "url": "https://www.nist.gov/chips/bosch-california-roseville",
       "retrievedAt": "2026-10-12T09:12:36.458Z",
       "sha256": "42c2b8e1e7804a26ca52e49140b066d1fa078d97994b779c5eced254dcf66987",
+      "publishedAt": null,
+      "excerpt": "Bosch (California) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/bosch-california-roseville Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum inform",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-b307a529111b-61cf451fed4e",
+      "name": "Official manufacturing project source — Bosch",
+      "url": "https://www.nist.gov/chips/bosch-california-roseville",
+      "retrievedAt": "2026-12-28T08:02:08.543Z",
+      "sha256": "61cf451fed4ece3cfd4fb8ade212cca4c083234a72905ba6a44a22479df0868c",
       "publishedAt": null,
       "excerpt": "Bosch (California) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/bosch-california-roseville Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum inform",
       "sourceAsOf": null
@@ -5964,6 +6334,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-b36075c749bb-7225a1d89f44",
+      "name": "Official manufacturing project source — GlobalWafers",
+      "url": "https://www.nist.gov/chips/globalwafers-missouri-st-peters",
+      "retrievedAt": "2026-12-28T08:02:09.462Z",
+      "sha256": "7225a1d89f441aa7b5cf686074b795243c65a6ae953e6791b92602a83e726f04",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce made direct funding awards to GlobalWafers America, LLC (GWA) and MEMC LLC (MEMC), subsidiaries of GlobalWafers Co., Ltd. (GlobalWafers), of up to $406 million to support the construction of new wafer manufacturing facilities in Sherman, Texas and St. Peters, Missouri. Economic And National Security Impact Silicon wafers, which will be produced by GWA in Sherman, Texas, are foundational components in the semiconductor ecosystems, serving as essential inputs for all chips, including leading-edge, mature-node, and memory chips. Approximately 90% of silicon wafers are sourced from East Asia today, with five corporations managing the majority of global supply – GlobalWafers is one of the five global leaders in this market. Accordingly, by supporting this facility, the U.S. is taking a meaningful step to strengthen supply chain resilience and help support a re",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-b36075c749bb-8633751f8bed",
       "name": "Official manufacturing project source — GlobalWafers",
       "url": "https://www.nist.gov/chips/globalwafers-missouri-st-peters",
@@ -6079,6 +6459,16 @@
       "url": "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html",
       "retrievedAt": "2026-11-23T08:58:48.511Z",
       "sha256": "1962b7018ce74e317939a226df97b6cdd1fd1d4103cff761970064e87e75e66d",
+      "publishedAt": null,
+      "excerpt": "Texas Instruments plans to invest more than $60 billion to manufacture | TI.com Home About TI Newsroom News releases 2025 Home About TI Newsroom News releases 2025 Texas Instruments plans to invest more than $60 billion to manufacture billions of foundational semiconductors in the U.S. Leading U.S. companies Apple, Ford, Medtronic, NVIDIA and SpaceX strengthen partnerships with TI to unleash the next era of American innovation 18 Jun 2025 | Manufacturing An employee monitors a wafer transfer at one of Texas Instruments’ 300mm semiconductor fabs in Sherman, Texas, SM1. NEWS HIGHLIGHTS: More than $60 billion investment includes seven U.S. semiconductor fabs across three manufacturing mega-sites in Texas and Utah supporting more than 60,000 new U.S. jobs Largest investment in foundational semiconductor manufacturing in U.S. history, building on TI’s almost-100-year legacy TI’s largest mega-",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-bf1440eb3128-258594549aae",
+      "name": "Official manufacturing project source — Texas Instruments",
+      "url": "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html",
+      "retrievedAt": "2026-12-28T08:02:13.023Z",
+      "sha256": "258594549aaed50e444248867ab47df5d93a3266949a73051171d870b68c3da1",
       "publishedAt": null,
       "excerpt": "Texas Instruments plans to invest more than $60 billion to manufacture | TI.com Home About TI Newsroom News releases 2025 Home About TI Newsroom News releases 2025 Texas Instruments plans to invest more than $60 billion to manufacture billions of foundational semiconductors in the U.S. Leading U.S. companies Apple, Ford, Medtronic, NVIDIA and SpaceX strengthen partnerships with TI to unleash the next era of American innovation 18 Jun 2025 | Manufacturing An employee monitors a wafer transfer at one of Texas Instruments’ 300mm semiconductor fabs in Sherman, Texas, SM1. NEWS HIGHLIGHTS: More than $60 billion investment includes seven U.S. semiconductor fabs across three manufacturing mega-sites in Texas and Utah supporting more than 60,000 new U.S. jobs Largest investment in foundational semiconductor manufacturing in U.S. history, building on TI’s almost-100-year legacy TI’s largest mega-",
       "sourceAsOf": null
@@ -6224,6 +6614,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-c100861a50a7-802c50c22d42",
+      "name": "Official manufacturing project source — Sumika (Sumitomo Chemical)",
+      "url": "https://www.nist.gov/chips/sumika-texas-baytown",
+      "retrievedAt": "2026-12-28T08:02:12.134Z",
+      "sha256": "802c50c22d42fa0e721b36e3f7d84c954a07e80555b8b5629ba2ef22fb32f360",
+      "publishedAt": null,
+      "excerpt": "Sumika (Texas) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/sumika-texas-baytown Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum information scie",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-c100861a50a7-84a407bb3d59",
       "name": "Official manufacturing project source — Sumika (Sumitomo Chemical)",
       "url": "https://www.nist.gov/chips/sumika-texas-baytown",
@@ -6329,6 +6729,16 @@
       "url": "https://www.nist.gov/chips/analog-devices-inc-washington-camas",
       "retrievedAt": "2026-12-21T07:13:42.873Z",
       "sha256": "26976456885e220472b384e2f5ea00d8940ec00516dc58a61c518755e32f161d",
+      "publishedAt": null,
+      "excerpt": "Analog Devices Inc. (Washington) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/analog-devices-inc-washington-camas Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Publi",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-c2d30d40ea94-2dda0e0b3d47",
+      "name": "Official manufacturing project source — Analog Devices",
+      "url": "https://www.nist.gov/chips/analog-devices-inc-washington-camas",
+      "retrievedAt": "2026-12-28T08:02:08.398Z",
+      "sha256": "2dda0e0b3d478b0b3ca53fdf12b99c8920da2289b24c9aaf31cfbd00c6ddc36e",
       "publishedAt": null,
       "excerpt": "Analog Devices Inc. (Washington) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/analog-devices-inc-washington-camas Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Publi",
       "sourceAsOf": null
@@ -6529,6 +6939,16 @@
       "url": "https://www.nist.gov/chips/hemlock-semiconductor-michigan-hemlock",
       "retrievedAt": "2026-11-02T02:08:35.635Z",
       "sha256": "5dce10b591e2f92003fe7c1c3d5c39fee5359b260c00c29ee55667da8d1a0d4e",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Hemlock Semiconductor (HSC) up to $325 million in direct funding to support the construction of a new manufacturing facility on HSC’s existing campus in Hemlock, Michigan, dedicated to the production of hyper-pure semiconductor-grade polysilicon.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-c83a9adf8ca8-660cd8ea627b",
+      "name": "Official manufacturing project source — Hemlock",
+      "url": "https://www.nist.gov/chips/hemlock-semiconductor-michigan-hemlock",
+      "retrievedAt": "2026-12-28T08:02:09.568Z",
+      "sha256": "660cd8ea627b6f9167d112ce2a43339f692f51b6dc9b2e46b5285c6f5283467a",
       "publishedAt": null,
       "excerpt": "The U.S. Department of Commerce awarded Hemlock Semiconductor (HSC) up to $325 million in direct funding to support the construction of a new manufacturing facility on HSC’s existing campus in Hemlock, Michigan, dedicated to the production of hyper-pure semiconductor-grade polysilicon.",
       "sourceAsOf": null
@@ -6744,6 +7164,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-d47d7667ec08-9bc25423c924",
+      "name": "Official manufacturing project source — Wolfspeed",
+      "url": "https://www.nist.gov/chips/wolfspeed-north-carolina-siler-city",
+      "retrievedAt": "2026-12-28T08:02:12.438Z",
+      "sha256": "9bc25423c924083a0f6b2d77eaee8db148f8744219a5e094702e6f09ab012b4c",
+      "publishedAt": null,
+      "excerpt": "Wolfspeed (North Carolina) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/wolfspeed-north-carolina-siler-city Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safe",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-d47d7667ec08-a18e6321bc4b",
       "name": "Official manufacturing project source — Wolfspeed",
       "url": "https://www.nist.gov/chips/wolfspeed-north-carolina-siler-city",
@@ -6819,6 +7249,16 @@
       "url": "https://www.nist.gov/chips/coherent-pennsylvania-easton",
       "retrievedAt": "2026-12-14T15:36:01.794Z",
       "sha256": "1bc2753546892e2f574092aec3a9e1665806bcfabf8cebc90f337c1047f58e54",
+      "publishedAt": null,
+      "excerpt": "Coherent (Pennsylvania) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/coherent-pennsylvania-easton Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-db3a0178ffa7-23819dd13956",
+      "name": "Official manufacturing project source — Coherent",
+      "url": "https://www.nist.gov/chips/coherent-pennsylvania-easton",
+      "retrievedAt": "2026-12-28T08:02:08.571Z",
+      "sha256": "23819dd13956e1cb9c486534b31af134b5454d679b1f160332751a07cd7d1d21",
       "publishedAt": null,
       "excerpt": "Coherent (Pennsylvania) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/coherent-pennsylvania-easton Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum",
       "sourceAsOf": null
@@ -6969,6 +7409,16 @@
       "url": "https://www.nist.gov/chips/powerex-pennsylvania-youngwood",
       "retrievedAt": "2026-12-07T09:47:08.126Z",
       "sha256": "0476a4dbd07d7f341238cb231bc05ecc7a9c04828e4162f03bc77af1f0a844cb",
+      "publishedAt": null,
+      "excerpt": "Powerex (Pennsylvania) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/powerex-pennsylvania-youngwood Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantu",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-de3637530ea0-0b4efa5ad100",
+      "name": "Official manufacturing project source — Powerex",
+      "url": "https://www.nist.gov/chips/powerex-pennsylvania-youngwood",
+      "retrievedAt": "2026-12-28T08:02:11.275Z",
+      "sha256": "0b4efa5ad10022031a9486feddeb4bad9bbfaeb5e781357b11127e61049d65db",
       "publishedAt": null,
       "excerpt": "Powerex (Pennsylvania) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/powerex-pennsylvania-youngwood Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantu",
       "sourceAsOf": null
@@ -7244,6 +7694,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-dfa177cf9614-c9b2ac30d537",
+      "name": "Official manufacturing project source — Samsung",
+      "url": "https://www.nist.gov/chips/samsung-electronics-texas-austin",
+      "retrievedAt": "2026-12-28T08:02:11.973Z",
+      "sha256": "c9b2ac30d537d3996fca1e71b40d4f48c2d4703b76d731579e50b0aa8fcb6931",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Samsung Austin Semiconductor, LLC, a subsidiary of Samsung Electronics (Samsung), up to $4.745 billion in direct funding under the CHIPS and Science Act to strengthen the resilience of the U.S. semiconductor supply chain, advance U.S. technology leadership, and fuel U.S. global competitiveness. Samsung – the only leading-edge semiconductor company that is a leader in both advanced memory and advanced logic technologies – is expected to invest over $37 billion dollars in the region in the coming years, and the investment would support the creation of over 15,000 jobs.",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-dfa177cf9614-e49be6d3fa21",
       "name": "Official manufacturing project source — Samsung",
       "url": "https://www.nist.gov/chips/samsung-electronics-texas-austin",
@@ -7309,6 +7769,16 @@
       "url": "https://www.nist.gov/chips/analog-devices-inc-oregon-beaverton",
       "retrievedAt": "2026-12-14T15:36:01.066Z",
       "sha256": "4233ad17501072da5ff5db8141f8b9ef706ebdae2b6846a6e1d4b0385dc4a175",
+      "publishedAt": null,
+      "excerpt": "Analog Devices Inc. (Oregon) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/analog-devices-inc-oregon-beaverton Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public sa",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-ef525b9dd4ce-4727709fc3de",
+      "name": "Official manufacturing project source — Analog Devices",
+      "url": "https://www.nist.gov/chips/analog-devices-inc-oregon-beaverton",
+      "retrievedAt": "2026-12-28T08:02:08.253Z",
+      "sha256": "4727709fc3deacba92f50623cbe41ded30e558d9be7a48f682df1287495d6943",
       "publishedAt": null,
       "excerpt": "Analog Devices Inc. (Oregon) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/analog-devices-inc-oregon-beaverton Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public sa",
       "sourceAsOf": null
@@ -7459,6 +7929,16 @@
       "url": "https://www.nist.gov/chips/wolfspeed-new-york-marcy",
       "retrievedAt": "2026-12-07T09:47:08.348Z",
       "sha256": "10e96c16023a737f018b2e2d62b280a46ee36e8adf6460f844687bb18440198b",
+      "publishedAt": null,
+      "excerpt": "Wolfspeed (New York) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/wolfspeed-new-york-marcy Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum inform",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-f21f6689ad04-14a018ebde20",
+      "name": "Official manufacturing project source — Wolfspeed",
+      "url": "https://www.nist.gov/chips/wolfspeed-new-york-marcy",
+      "retrievedAt": "2026-12-28T08:02:12.417Z",
+      "sha256": "14a018ebde201e17ec22164a4f9d6d8c7dcb5fc5a6bd5200284bee9b34281315",
       "publishedAt": null,
       "excerpt": "Wolfspeed (New York) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/wolfspeed-new-york-marcy Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum inform",
       "sourceAsOf": null
@@ -7624,6 +8104,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-f3097e9ed9cd-5a01900923de",
+      "name": "Official manufacturing project source — TSMC",
+      "url": "https://pr.tsmc.com/english/news/3210",
+      "retrievedAt": "2026-12-28T08:02:07.932Z",
+      "sha256": "5a01900923de75b6c85eba67437163d5494bb67f3d7d621ca6f6d3f77c3e43ad",
+      "publishedAt": null,
+      "excerpt": "TSMC Intends to Expand Its Investment in the United States to US$165 Billion to Power the Future of AI Skip to main content en zh-hant zh-hans ja Dedicated IC Foundry Dedicated IC Foundry Overview Technology Overview Logic Technology Specialty Technology TSMC 3DFabric® Technology Platforms Future R&D Plans Manufacturing Overview Fab Locations Fab Capacity GIGAFAB® Facilities Engineering Performance Optimization Agile and Intelligent Operations Open Innovation Platform® Overview IP Alliance EDA Alliance Design Center Alliance Cloud Alliance Value Chain Alliance TSMC 3DFabric® Alliance Services Overview Advanced Packaging Mask Services eFoundry® CyberShuttle® University FinFET Program Grand Alliance Overview Innovate with TSMC! Investors Investors Overview Financials Fundamentals Quarterly Results Annual Reports Monthly Revenue Historical Information SEC Filings Financial Reports Financial",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-f586b33ebaa2-0224ee96a2ef",
       "name": "Official manufacturing project source — Polar",
       "url": "https://www.nist.gov/chips/polar-semiconductor-minnesota-bloomington",
@@ -7719,6 +8209,16 @@
       "url": "https://www.nist.gov/chips/polar-semiconductor-minnesota-bloomington",
       "retrievedAt": "2026-10-12T08:42:45.266Z",
       "sha256": "76cd7fcd3a470bad71476bb9b24b64491369bc606c95f3dc96b3597c743d7d64",
+      "publishedAt": null,
+      "excerpt": "The U.S. Department of Commerce awarded Polar Semiconductor (Polar) up to $123 million in total direct funding under the CHIPS and Science Act to expand and modernize the company’s manufacturing facility in Bloomington, Minnesota, which is expected to almost double its U.S. production capacity of sensor and power chips within two years. The CHIPS incentive award catalyzes an investment of more than $525 million from private, state, and federal sources to transform Polar from a majority foreign-owned in-house manufacturer to a majority U.S.-owned commercial foundry, expanding opportunities for U.S. chip designers to innovate and produce technologies domestically. Through Polar’s semiconductor manufacturing operations, the investment is expected to create over 160 manufacturing and construction jobs in Minnesota.",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-f586b33ebaa2-9e563be87b85",
+      "name": "Official manufacturing project source — Polar",
+      "url": "https://www.nist.gov/chips/polar-semiconductor-minnesota-bloomington",
+      "retrievedAt": "2026-12-28T08:02:11.269Z",
+      "sha256": "9e563be87b85f6c4df5735dba13bd1c5389f6732161a79aa2b679ec5ee5cfe20",
       "publishedAt": null,
       "excerpt": "The U.S. Department of Commerce awarded Polar Semiconductor (Polar) up to $123 million in total direct funding under the CHIPS and Science Act to expand and modernize the company’s manufacturing facility in Bloomington, Minnesota, which is expected to almost double its U.S. production capacity of sensor and power chips within two years. The CHIPS incentive award catalyzes an investment of more than $525 million from private, state, and federal sources to transform Polar from a majority foreign-owned in-house manufacturer to a majority U.S.-owned commercial foundry, expanding opportunities for U.S. chip designers to innovate and produce technologies domestically. Through Polar’s semiconductor manufacturing operations, the investment is expected to create over 160 manufacturing and construction jobs in Minnesota.",
       "sourceAsOf": null
@@ -7869,6 +8369,16 @@
       "url": "https://www.nist.gov/chips/coherent-texas-sherman",
       "retrievedAt": "2026-11-30T09:50:13.194Z",
       "sha256": "772e458e813281c200d584fea89e6dc39f1d20838eecb8a7549f7fa803934a59",
+      "publishedAt": null,
+      "excerpt": "Coherent (Texas) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/coherent-texas-sherman Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum information",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-f6536e389732-94af2f5ac4bb",
+      "name": "Official manufacturing project source — Coherent",
+      "url": "https://www.nist.gov/chips/coherent-texas-sherman",
+      "retrievedAt": "2026-12-28T08:02:09.001Z",
+      "sha256": "94af2f5ac4bb2c55e792f19516a32cfa9a4c33d84e98da54273d4601facfb3e1",
       "publishedAt": null,
       "excerpt": "Coherent (Texas) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/coherent-texas-sherman Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum information",
       "sourceAsOf": null
@@ -8104,6 +8614,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-f6f816cb7871-fcd3165f2270",
+      "name": "Official manufacturing project source — Microchip Technology",
+      "url": "https://www.nist.gov/chips/microchip-technology-inc-colorado-colorado-springs",
+      "retrievedAt": "2026-12-28T08:02:10.831Z",
+      "sha256": "fcd3165f22700edc25eb6933de59f127d14e51b697a8e10760fb98611c83b366",
+      "publishedAt": null,
+      "excerpt": "Microchip Technology, Inc. (Colorado) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/microchip-technology-inc-colorado-colorado-springs Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance exce",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-f77c17523a5d-090ce6e7a103",
       "name": "Official manufacturing project source — IntelliEPI",
       "url": "https://www.nist.gov/chips/intelliepi-texas-allen",
@@ -8189,6 +8709,16 @@
       "url": "https://www.nist.gov/chips/intelliepi-texas-allen",
       "retrievedAt": "2026-12-14T15:36:03.413Z",
       "sha256": "807b4b04d732ff243fcc0d14595e6997e9b32ae25dbef5aebeb694a3e7a08525",
+      "publishedAt": null,
+      "excerpt": "IntelliEPI (Texas) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/intelliepi-texas-allen Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum informatio",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-f77c17523a5d-90351b42289a",
+      "name": "Official manufacturing project source — IntelliEPI",
+      "url": "https://www.nist.gov/chips/intelliepi-texas-allen",
+      "retrievedAt": "2026-12-28T08:02:10.402Z",
+      "sha256": "90351b42289aec16ef467760337d3717a9db7d523279d30ecdbd317b9ae3a5e0",
       "publishedAt": null,
       "excerpt": "IntelliEPI (Texas) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/intelliepi-texas-allen Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Physics Public safety Quantum informatio",
       "sourceAsOf": null
@@ -8394,6 +8924,16 @@
       "sourceAsOf": null
     },
     {
+      "id": "industrial-primary-f8a5eeae477d-e6fbd51dc6e6",
+      "name": "Official manufacturing project source — Analog Devices",
+      "url": "https://www.nist.gov/chips/analog-devices-inc-massachusetts-chelmsford",
+      "retrievedAt": "2026-12-28T08:02:08.251Z",
+      "sha256": "e6fbd51dc6e639ef11ee5678ad320ac6785542d8d63fe9e27fca90cffba1b7d6",
+      "publishedAt": null,
+      "excerpt": "Analog Devices Inc. (Massachusetts) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/analog-devices-inc-massachusetts-chelmsford Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Ph",
+      "sourceAsOf": null
+    },
+    {
       "id": "industrial-primary-f8a5eeae477d-ec33e5a21d32",
       "name": "Official manufacturing project source — Analog Devices",
       "url": "https://www.nist.gov/chips/analog-devices-inc-massachusetts-chelmsford",
@@ -8421,6 +8961,16 @@
       "sha256": "f1eef4740658b81bc8c7dc7b27621a085bfd744645de45b070544b7c55247b69",
       "publishedAt": null,
       "excerpt": "Analog Devices Inc. (Massachusetts) | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/chips/analog-devices-inc-massachusetts-chelmsford Search NIST Menu Close Publications What We Do All Topics Advanced communications Bioscience Buildings and construction Chemistry Cybersecurity and Privacy Electronics Energy Environment Fire Forensic science Health Information technology Infrastructure Manufacturing Materials Mathematics and statistics Metrology Nanotechnology Neutron research Performance excellence Ph",
+      "sourceAsOf": null
+    },
+    {
+      "id": "industrial-primary-fb663af270b5-1020c56083df",
+      "name": "Official manufacturing project source — status review",
+      "url": "https://pressroom.toyota.com/toyota-charges-into-u-s-battery-manufacturing/",
+      "retrievedAt": "2026-12-28T08:02:07.932Z",
+      "sha256": "1020c56083df176bc8dc5139c83885a31975a70491f91cd0e3a9c26df813983e",
+      "publishedAt": null,
+      "excerpt": "Toyota Charges into U.S. Battery Manufacturing - Toyota USA Newsroom Product Cars & Minivans Camry Corolla Gas Hybrid Hatchback Crown Mirai Prius Hybrid Plug-in Hybrid Sienna Trucks Tacoma Gas Hybrid Tundra Gas Hybrid Crossovers & SUVs 4Runner b Z b Z Woodland C-HR Corolla Cross Gas Hybrid Crown Signia Grand Highlander Highlander Land Cruiser RAV4 Hybrid Plug-in Hybrid Sequoia Sports Cars GR86 GR Corolla GR Supra Electrified Cars & Minivans Camry Corolla Hybrid Crown Mirai Prius Hybrid Plug-in Hybrid Sienna Trucks Tacoma i -FORCE MAX Tundra i -FORCE MAX Crossovers & SUVs 4Runner b Z b Z Woodland C-HR Corolla Cross Hybrid Crown Signia Grand Highlander Highlander Land Cruiser RAV4 Hybrid Plug-in Hybrid Sequoia Concept Vehicles Historic Vehicles Auto Shows & Events New Product Showcase U.S. Shows CES Chicago Detroit Los Angeles New York SEMA Global Shows What’s New What’s New for 2028 What’",
       "sourceAsOf": null
     },
     {
@@ -8702,6 +9252,16 @@
       "publishedAt": null,
       "excerpt": "Last updated September 22, 2026",
       "sourceAsOf": "2026-09-22"
+    },
+    {
+      "id": "industrial-sia-index-0ae505beb13c",
+      "name": "SIA semiconductor supply chain investment tracker",
+      "url": "https://www.semiconductors.org/chip-supply-chain-investments/",
+      "retrievedAt": "2026-12-28T08:02:02.459Z",
+      "sha256": "0ae505beb13ce6b6c7d8156065cff3e4e1084cb89ce1be0837f4618cea029d71",
+      "publishedAt": null,
+      "excerpt": "Last updated December 17, 2026",
+      "sourceAsOf": "2026-12-17"
     },
     {
       "id": "industrial-sia-index-146b3bb91b89",
@@ -20071,7 +20631,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-23afcdeefec0-8b5326e20cf4",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-23afcdeefec0-441adb935e83",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20123,7 +20685,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20175,7 +20738,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20232,7 +20796,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [
@@ -20297,7 +20862,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20365,7 +20931,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-ef525b9dd4ce-dda0c9ddee87",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-ef525b9dd4ce-4727709fc3de",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20433,7 +21001,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-c2d30d40ea94-26976456885e",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-c2d30d40ea94-2dda0e0b3d47",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20501,7 +21071,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-f8a5eeae477d-78fb37f59065",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-f8a5eeae477d-e6fbd51dc6e6",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20567,7 +21139,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-a4cb47e564fc-ac3720814acd",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-a4cb47e564fc-8d5ab62bbb63",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [
@@ -20576,7 +21150,7 @@
           "date": "2026-09-16",
           "status": "operating",
           "sourceIds": [
-            "industrial-primary-a4cb47e564fc-ac3720814acd"
+            "industrial-primary-a4cb47e564fc-8d5ab62bbb63"
           ],
           "note": "첫 양자 웨이퍼 제조가 실제 시작됐다는 기업 확인입니다. 투자 확대 전부가 완공됐다는 뜻은 아닙니다."
         }
@@ -20630,7 +21204,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20698,7 +21273,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-3875a62b07d0-a8a90f8af4f2",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-3875a62b07d0-b9b30792c1e9",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20787,7 +21364,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-b307a529111b-198c63d3569a",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-b307a529111b-61cf451fed4e",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20840,7 +21419,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20892,7 +21472,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -20960,7 +21541,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-db3a0178ffa7-76ff930330ba",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-db3a0178ffa7-23819dd13956",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21028,7 +21611,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-f6536e389732-97f75c5ed48e",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-f6536e389732-94af2f5ac4bb",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21097,7 +21682,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-5a3390455939-9fa56ee13048",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-5a3390455939-c0c13ce7ff42",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21149,7 +21736,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21201,7 +21789,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21253,7 +21842,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21321,7 +21911,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-52ca0b0a770e-777e0bd3e1cd",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-52ca0b0a770e-e8dbca3a64a0",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21373,7 +21965,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21425,7 +22018,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21493,7 +22087,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-6b9d1ab5e0c3-f9b8533df34b",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-6b9d1ab5e0c3-36402824d6a2",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21546,7 +22142,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21614,7 +22211,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-477b847cd8bd-a41f4a0cf242",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-477b847cd8bd-4b6fd57137fc",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21666,7 +22265,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21718,7 +22318,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21770,7 +22371,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21838,7 +22440,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-b36075c749bb-8633751f8bed",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-b36075c749bb-7225a1d89f44",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21906,7 +22510,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-c83a9adf8ca8-9b59cf4ea065",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-c83a9adf8ca8-660cd8ea627b",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -21974,7 +22580,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-aae88cd88fbe-01d3729d8e4a",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-aae88cd88fbe-aec025a2008e",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22026,7 +22634,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22078,7 +22687,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22146,7 +22756,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-13bfe9942906-0d229a98001b",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-13bfe9942906-8f7efb30d56c",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22214,7 +22826,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-75dc123fa557-5e73f033b1a9",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-75dc123fa557-65791262d0d5",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22282,7 +22896,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-50ea577a0d3e-73854878d8fc",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-50ea577a0d3e-002d228ed250",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22351,7 +22967,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-a9a7ed092782-842228b776df",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-a9a7ed092782-6a0b00118298",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [
@@ -22432,7 +23050,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-f77c17523a5d-2ea4cbbfcf27",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-f77c17523a5d-90351b42289a",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22484,7 +23104,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22539,7 +23160,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [
@@ -22603,7 +23225,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22655,7 +23278,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22707,7 +23331,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22771,7 +23396,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-08f0bb718a4a-91b761f4c540",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-08f0bb718a4a-f0421fdfecc8",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [
@@ -22780,7 +23407,7 @@
           "date": "2026-03-26",
           "status": "planned",
           "sourceIds": [
-            "industrial-primary-08f0bb718a4a-91b761f4c540"
+            "industrial-primary-08f0bb718a4a-f0421fdfecc8"
           ],
           "note": "매입한 기존 공장은 운영 중이나 신규 InP 생산 증설은 개조 계획 단계입니다. 기존 건물 운영을 새 증설의 통전·양산으로 보지 않습니다."
         }
@@ -22850,7 +23477,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-4837fc060a08-7bd0fb5eeb6e",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-4837fc060a08-7b0ff22406ac",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22918,7 +23547,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-661ae75792f2-4ec4cbc46ab2",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-661ae75792f2-8ebfe8c6f01e",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -22970,7 +23601,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23022,7 +23654,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23074,7 +23707,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23142,7 +23776,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-f6f816cb7871-a7bf8f693584",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-f6f816cb7871-fcd3165f2270",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23210,7 +23846,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-afa4f0e45ff5-d3be241f7b63",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-afa4f0e45ff5-a66906b5e8ea",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23292,7 +23930,10 @@
         "industrial-primary-55a2aaad6860-30caf6f638b6",
         "industrial-primary-6db62a5ec909-ae05b39281e0",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-55a2aaad6860-e5ecc7b43dcf",
+        "industrial-primary-6db62a5ec909-bab78681ab9b",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [
@@ -23301,7 +23942,7 @@
           "date": "2025-06-12",
           "status": "construction",
           "sourceIds": [
-            "industrial-primary-6db62a5ec909-ae05b39281e0"
+            "industrial-primary-6db62a5ec909-bab78681ab9b"
           ],
           "note": "첫 Idaho Fab의 실제 건설 공정 달성이 확인됩니다. 두 번째 Fab 추가 계획과 2027년 생산 목표를 현재 완료로 해석하지 않습니다. 이 상태 근거의 날짜는 2025년 6월입니다."
         }
@@ -23371,7 +24012,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-a68fd76d83ea-0e8e4a0ede62",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-a68fd76d83ea-b6bb5b94c7b2",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23439,7 +24082,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-90f63283a206-90e0bf750ffa",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-90f63283a206-74e461aad762",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23491,7 +24136,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23543,7 +24189,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23595,7 +24242,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23663,7 +24311,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-003dfb42d05e-cd97ec29e25e",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-003dfb42d05e-9ea1e18986cf",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23731,7 +24381,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-77371b694eaf-b633c53538c9",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-77371b694eaf-3a4318ce6e8c",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23786,7 +24438,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23842,7 +24495,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23894,7 +24548,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23946,7 +24601,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -23998,7 +24654,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24066,7 +24723,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-f586b33ebaa2-4560373ea5cd",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-f586b33ebaa2-9e563be87b85",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24134,7 +24793,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-de3637530ea0-c0a50cc52ae5",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-de3637530ea0-0b4efa5ad100",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24186,7 +24847,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24254,7 +24916,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-44ec70b28d3e-f7ea27a793b5",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-44ec70b28d3e-8161e7429b8f",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24306,7 +24970,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24374,7 +25039,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-491d233cc075-19f9eb777091",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-491d233cc075-e5927ee85d48",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24426,7 +25093,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24494,7 +25162,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-dfa177cf9614-9aaaee4d2c27",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-dfa177cf9614-c9b2ac30d537",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24577,7 +25247,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-7fa761515026-f32f1675ef0b",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-7fa761515026-2d455971ad1c",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24631,7 +25303,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24683,7 +25356,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24751,7 +25425,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-7866a15332df-51d9351a662b",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-7866a15332df-9541438ef741",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24803,7 +25479,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24871,7 +25548,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-7bcef72c4892-c481bdddf6f4",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-7bcef72c4892-a6b1d685a973",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24923,7 +25602,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -24975,7 +25655,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25027,7 +25708,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25079,7 +25761,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25131,7 +25814,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25199,7 +25883,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-c100861a50a7-c4d5ba0fe2d8",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-c100861a50a7-802c50c22d42",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25251,7 +25937,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25303,7 +25990,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25355,7 +26043,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25407,7 +26096,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25485,7 +26175,10 @@
         "industrial-primary-116efe11b400-e07e952688e3",
         "industrial-primary-35cebb2f5e64-8c95ae323010",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-116efe11b400-37337c5eaded",
+        "industrial-primary-35cebb2f5e64-0ce057510966",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25547,7 +26240,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-59751b64cb0a-e8387dcc4415",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-59751b64cb0a-b6674a96d8f9",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25619,7 +26314,10 @@
         "industrial-primary-116efe11b400-e07e952688e3",
         "industrial-primary-bf1440eb3128-66ca439811fd",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-116efe11b400-37337c5eaded",
+        "industrial-primary-bf1440eb3128-258594549aae",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25672,7 +26370,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25724,7 +26423,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25760,7 +26460,8 @@
       "asOf": "2026-12-17",
       "sourceIds": [
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25815,7 +26516,9 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-f3097e9ed9cd-5a01900923de",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25869,7 +26572,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25921,7 +26625,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -25973,7 +26678,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -26025,7 +26731,8 @@
         "industrial-sia-index-af5964f4245a",
         "industrial-sia-index-74dae45f8087",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -26093,7 +26800,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-f21f6689ad04-ace6d0ee9d8a",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-f21f6689ad04-14a018ebde20",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -26182,7 +26891,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-d47d7667ec08-8e8a24d9305a",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-d47d7667ec08-9bc25423c924",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
@@ -26251,7 +26962,9 @@
         "industrial-sia-index-74dae45f8087",
         "industrial-primary-3752f9323c24-f96df8b4a43a",
         "industrial-sia-index-146b3bb91b89",
-        "industrial-sia-investments-823067baf3ba"
+        "industrial-sia-investments-823067baf3ba",
+        "industrial-primary-3752f9323c24-f083e42140ea",
+        "industrial-sia-index-0ae505beb13c"
       ],
       "capacityFacts": [],
       "events": [],
